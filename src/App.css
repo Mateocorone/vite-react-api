@@ -1,42 +1,20 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-}
+#root { max-width: 1200px; margin: 0 auto; padding: 2rem; text-align: center; }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
-}
+.search { padding: .6rem 1rem; width: 100%; max-width: 400px; border-radius: 8px; border: 1px solid #ccc; font-size: 1rem; }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
+.card { background: #ffd90f; color: #222; border: none; border-radius: 12px; padding: 1rem; cursor: pointer; transition: transform .2s; }
+.card:hover { transform: translateY(-4px); }
+.card img { width: 100%; height: 180px; object-fit: contain; }
+.card h3 { margin: .5rem 0 .25rem; font-size: 1rem; }
+.card p { margin: 0; font-size: .85rem; }
 
-.card {
-  padding: 2em;
-}
+.pagination { display: flex; gap: 1rem; justify-content: center; align-items: center; }
 
-.read-the-docs {
-  color: #888;
-}
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center; padding: 1rem; }
+.modal { position: relative; background: #fff; color: #222; border-radius: 12px; padding: 1.5rem; width: 100%; max-width: 420px; max-height: 90vh; overflow-y: auto; text-align: left; }
+.modal img { display: block; margin: 0 auto; height: 200px; }
+.close { position: absolute; top: .5rem; right: .5rem; }
+
+.error { color: #e74c3c; }
