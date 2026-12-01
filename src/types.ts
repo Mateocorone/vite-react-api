@@ -1,8 +1,8 @@
 export interface Character {
   id: number
   name: string
-  age: number
-  birthdate: number | null
+  age: number | null
+  birthdate: string | null
   gender: string
   occupation: string
   status: string
@@ -14,6 +14,6 @@ export interface CharactersResponse {
   count: number
   next: string | null
   prev: string | null
-  page: number
+  pages: number
   results: Character[]
 }
