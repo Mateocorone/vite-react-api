@@ -12,3 +12,11 @@ export async function getCharacters(page = 1): Promise<CharactersResponse> {
 export function getImageUrl(path: string): string {
   return `${CDN_URL}${path}`
 }
+
+export async function getAllCharacters(): Promise<Character[]> {
+  const first = await getCharacters(1)
+  const rest = await Promise.all(
+    Array.from({ length: first.pages - 1 }, (_, i) => getCharacters(i + 2))
+  )
+  return [...first.results, ...rest.flatMap((r) => r.results)]
+}
