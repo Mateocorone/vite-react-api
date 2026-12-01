@@ -6,7 +6,7 @@ export interface Character {
   gender: string
   occupation: string
   status: string
-  phrases: string
+  phrases: string[]
   portrait_path: string
 }
 
