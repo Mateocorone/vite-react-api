@@ -1,4 +1,4 @@
-import type { CharactersResponse } from '../types'
+import type { Character, CharactersResponse } from '../types'
 
 const BASE_URL = 'https://thesimpsonsapi.com/api'
 const CDN_URL = 'https://cdn.thesimpsonsapi.com/500'
